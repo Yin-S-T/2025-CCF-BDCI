@@ -1,0 +1,44 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# 数据文件（太大，不提交）
+*.npz
+*.npy
+*.pkl
+*.pt
+*.pth
+
+# 日志
+outputs/logs/
+*.log
+
+# 临时文件
+temp_*.py
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 训练产出（保留在本地，不提交GitHub）
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+outputs/submissions/*
+!outputs/submissions/.gitkeep
+
+# DyGLib 第三方库（含原始数据，整体不入库，仅保留上游引用）
+external/
+

@@ -1,0 +1,31 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 虚拟环境
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 构建与安装
+build/
+dist/
+*.egg-info/
+
+# 模型和大文件
+models/checkpoints/
+outputs/
+logs/
+*.pt
+*.npy
+*.npz
+
+# 其他
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
